@@ -1,7 +1,10 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
 
-
+*{
+    margin: 0;
+    padding: 0;
+}
 
 header{
 
@@ -32,14 +35,60 @@ header{
     
 }
 
+
+.hero-banner{
+    background-image:url(./assets/banner.jpg);
+    background-size:contain;
+    min-width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+   
+    
+    h1{
+        font-family: inter;
+        padding-top: 8.77vw;
+        padding-bottom: 16px;
+        color: white;
+        font-size: 80px;
+        font-weight: 700;
+        line-height: 1;
+        letter-spacing: -3.2px;   
+        text-align: center;
+    }
+    p{
+    
+        font-size: 22px;
+        color: #ffffffE5;
+        line-height: 1.0909090909090908;
+        font-weight: 400;  
+        width: 53.45vw;
+        text-align: center;
+        
+    }
+    button{
+        margin-top: 18vw;
+        margin-bottom: 5.1vw;
+        width: 18.18vw;
+        height: 4.77vw;
+        font-size: 24px;
+    }
+  
+    
+
+}
+
 .button-common{
 
-    @import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
     color: white;
     background: #1d4ed8FF;
     border-radius: 10px;
     border: none;
+    font-family: inter;
     font-size: 16px;
     font-weight: 700;
     text-align: center;
+    cursor: pointer;
 }
