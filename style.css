@@ -1,0 +1,45 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+
+
+
+header{
+
+    height: 96px;
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 7.42%;
+    margin-right: 7.42%;
+    align-items: center;
+    
+    ul{
+        display: flex;
+        align-items: center;
+        list-style: none;
+        gap: 1.56vw;
+        color: #575757;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 1.6;
+    }
+
+    button{
+        width: 12vw;
+        height: 3.1vw;
+    }
+
+    
+}
+
+.button-common{
+
+    @import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+    color: white;
+    background: #1d4ed8FF;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+}
